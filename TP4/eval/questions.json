@@ -1,0 +1,17 @@
+[
+  {
+    "id": "q1",
+    "question": "Quels sont les sujets de PFE proposés ?",
+    "expected_doc_type": "email"
+  },
+  {
+    "id": "q2",
+    "question": "Comment valider une UE ?",
+    "expected_doc_type": "admin_pdf"
+  },
+  {
+    "id": "q3",
+    "question": "Dans quels cas on peut avoir un Conseil de discipline",
+    "expected_doc_type": "admin_pdf"
+  }
+]
