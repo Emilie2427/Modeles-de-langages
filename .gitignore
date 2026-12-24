@@ -1,5 +1,6 @@
+venv/
+.venv/
 __pycache__/
 *.pyc
-.venv/
-venv/
-.DS_Store
+.ipynb_checkpoints/
+TP1/rapport3.md
