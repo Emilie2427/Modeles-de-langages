@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*:Zone.Identifier
+gpt2_weights/
+sms_spam_collection/
+sms_spam_collection.zip
+train.csv
+test.csv
