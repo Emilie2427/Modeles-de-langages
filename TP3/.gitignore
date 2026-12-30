@@ -1,0 +1,24 @@
+# Fichiers lourds et données téléchargées dans le TP3
+gpt2_weights/
+sms_spam_collection.zip
+sms_spam_collection/
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Système / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
